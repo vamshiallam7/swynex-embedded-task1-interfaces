@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Validated as NORMAL with unit V (42V <= 60V)","[NORMAL] SAMPLE-0001 | voltage: 42.0V (Max: 60.0V) -> NORMAL",PASS,"practice-data.csv row 1; see evidence/validation_output.png"
+T02,Missing or empty input,"Rejected with ERROR_MISSING_INPUT flagging empty value field","[ERROR_MISSING_INPUT] Missing or empty field: value",PASS,"Synthetic input SYN-0002 (empty value); see evidence/validation_output.png"
+T03,Constraint violation,"Rejected with ERROR_CONSTRAINT_VIOLATION for unsupported sensor/negative value","[ERROR_CONSTRAINT_VIOLATION] Unsupported sensor type: pressure",PASS,"Synthetic input SYN-0003 (sensor=pressure, value=-10); see evidence/validation_output.png"
